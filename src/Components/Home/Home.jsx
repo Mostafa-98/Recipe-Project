@@ -61,7 +61,7 @@ const Home = () => {
                                     <i className="fa-solid fa-earth-europe p-2 mt-2"></i>
                                     <h2 style={{ fontFamily: 'Pacifico, cursive' }} className=" text-xl text-center mt-2">{product.strArea}</h2>
                                 </div>
-                                <NavLink to={`/productdetails/${product.idMeal} `} className=" px-24   bg-[#919D36] border rounded-2xl p-2 mt-4">Recipe</NavLink>
+                                <NavLink to={`/productdetails/${product.idMeal} `} className=" block text-center w-full   bg-[#919D36] border rounded-2xl p-2 mt-4">Recipe</NavLink>
                             </div>
                         </div>
                     ))}

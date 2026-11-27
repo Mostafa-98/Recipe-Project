@@ -62,7 +62,7 @@ const Lamb = () => {
                 <img src={product.strMealThumb} alt={product.strMeal} className=" group-hover:rotate-[360deg] duration-700 transition-all  rounded-full w-full" />
                 <h3 style={{ fontFamily: 'Pacifico, cursive' }} className="text-2xl text-center mb-5 mt-2">{product.strMeal.split(" ").splice(0,3).join(" ")}</h3>
                 <NavLink
-                  to={`/productdetails/${product.idMeal} `} className=" px-24 w-full  bg-[#919D36] border rounded-2xl p-2 mt-2">Recipe</NavLink>
+                  to={`/productdetails/${product.idMeal} `} className=" block text-center w-full  bg-[#919D36] border rounded-2xl p-2 mt-2">Recipe</NavLink>
               </div>
             </div>
           ))}
